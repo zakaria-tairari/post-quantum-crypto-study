@@ -71,7 +71,7 @@ def main():
             print("\n[6] Bob checks whether the message was modified")
 
             modified_message = b"I hate Cryptography"
-            print("Modified message:", message.decode())
+            print("Modified message:", modified_message.decode())
             
             tampered_result = bob.verify(modified_message, signature, alice_public_key)
 
