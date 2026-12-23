@@ -1,0 +1,4 @@
+algorithm,family,public_key_bytes,ciphertext_bytes,signature_bytes,shared_secret_bytes
+ML-KEM-768,KEM,1184,1088.0,,32.0
+ML-DSA-65,Signature,1952,,3309.0,
+SLH_DSA_PURE_SHA2_128S,Signature,32,,7856.0,
