@@ -5,7 +5,7 @@ ALGORITHM = "SLH_DSA_PURE_SHA2_128S"
 
 
 def test_valid_signature():
-    message = b"Sometimes I love Cryptography"
+    message = b"I love Cryptography"
 
     with oqs.Signature(ALGORITHM) as alice:
         alice_public_key = alice.generate_keypair()

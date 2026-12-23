@@ -4,7 +4,7 @@ import oqs
 ALGORITHM = "ML-DSA-65"
 
 def test_valid_signature():
-    message = b"Post-Quantum Cryptography Project"
+    message = b"I love Cryptography"
 
     with oqs.Signature(ALGORITHM) as alice:
         public_key = alice.generate_keypair()
@@ -31,7 +31,7 @@ def test_modified_message():
 
 
 def test_modified_signature():
-    message = b"Post-Quantum Cryptography Project"
+    message = b"I hate Cryptography"
 
     with oqs.Signature(ALGORITHM) as alice:
         public_key = alice.generate_keypair()

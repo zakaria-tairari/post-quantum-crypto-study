@@ -59,11 +59,7 @@ def main():
         print("\n[5] Bob verifies Alice's signature")
 
         with oqs.Signature(ALGORITHM) as bob:
-            is_valid = bob.verify(
-                message,
-                signature,
-                alice_public_key
-            )
+            is_valid = bob.verify(message, signature, alice_public_key)
 
             if is_valid:
                 print("SUCCESS: Alice's signature is valid.")
@@ -77,6 +73,7 @@ def main():
             print("\n[6] Bob checks whether the message was modified")
 
             modified_message = b"I hate Cryptography"
+            print("Modified message:", message.decode())
 
             tampered_result = bob.verify(modified_message, signature, alice_public_key)
 
